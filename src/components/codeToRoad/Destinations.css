@@ -1,0 +1,59 @@
+/* Destinations component specific styles - uses Bootstrap 5 utility classes too */
+.destinations-row {
+  --card-img-height: 200px;
+}
+
+.destination-card {
+  border-radius: 0.6rem;
+  overflow: hidden;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.destination-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(18, 38, 63, 0.12);
+}
+
+.destination-img {
+  height: var(--card-img-height);
+  width: 100%;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+}
+
+.destination-body {
+  padding-bottom: 0.75rem;
+}
+
+.desti-buttons {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0),
+    rgba(255, 255, 255, 0.98)
+  );
+}
+
+/* Ensure buttons sit flush at bottom and card content grows to fill space */
+.destination-card .card-body {
+  flex: 1 1 auto;
+}
+
+.destination-card .d-grid {
+  flex-shrink: 0;
+}
+
+/* Consistent spacing on small devices */
+@media (max-width: 576px) {
+  .destinations-row {
+    --card-img-height: 180px;
+  }
+}
+
+@media (min-width: 992px) {
+  .destinations-row {
+    --card-img-height: 220px;
+  }
+}
